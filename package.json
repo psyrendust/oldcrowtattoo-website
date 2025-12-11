@@ -19,7 +19,7 @@
     "gulp-sourcemaps": "1.6.0",
     "gulp-uglify": "1.5.3",
     "gulp-uncss": "1.0.4",
-    "js-yaml": "3.5.3",
+    "js-yaml": "4.1.1",
     "node-sass-css-importer": "0.0.3",
     "rimraf": "2.5.2",
     "run-sequence": "1.1.5",
